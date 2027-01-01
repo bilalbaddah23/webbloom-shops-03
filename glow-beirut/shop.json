@@ -1,0 +1,120 @@
+{
+  "name": "Glow Beirut",
+  "name_ar": "غلو بيروت",
+  "sells": "Personalized candles, printed gifts and décor",
+  "sells_ar": "شموع شخصية وهدايا مطبوعة وديكور",
+  "look": "soft",
+  "colors": {
+    "main": "#714437",
+    "background": "#fff7ef"
+  },
+  "tagline": "Small gifts with a personal touch",
+  "tagline_ar": "هدايا صغيرة بلمسة شخصية",
+  "about": "Glow Beirut makes personalized gifts and décor in Lebanon. Message the shop on Instagram to discuss a custom order.",
+  "about_ar": "غلو بيروت يصنع هدايا شخصية وقطع ديكور في لبنان. راسلوا المحلّ على إنستغرام للطلبات المخصّصة.",
+  "city": "Jdeideh",
+  "city_ar": "الجديدة",
+  "phone": "+961 81 717 392",
+  "instagram": "glowbeirut.lb",
+  "delivery": "Delivery across Lebanon",
+  "delivery_ar": "توصيل إلى جميع المناطق اللبنانية",
+  "currency": "USD",
+  "research": {
+    "followers": 746,
+    "last_post": "2026-12-31",
+    "checked_on": "2027-01-01",
+    "no_website_check": "Public Instagram bio and Google checked. The linked glowbeirut.shop displays a Shopify store unavailable message. The similarly named glowbeirut.com belongs to a separate fashion business.",
+    "domain_idea": "glowbeirutgifts.com",
+    "personal_line": "The little deer next to the custom candle letters is a lovely detail.",
+    "missing": [
+      "Logo",
+      "Street address",
+      "Map",
+      "Opening hours",
+      "WhatsApp",
+      "Delivery fee and timing",
+      "Payment",
+      "Exchange",
+      "Published prices"
+    ]
+  },
+  "hero": "photos/hero.jpg",
+  "products": [
+    {
+      "id": "name-candle",
+      "name": "Personalized name candle",
+      "name_ar": "شمعة بالاسم",
+      "type": "Candles",
+      "type_ar": "شموع",
+      "price": 16,
+      "price_is_demo": true,
+      "text": "Letter candles spell out a name on an oval base, with a small deer beside them.",
+      "text_ar": "شموع على شكل حروف تكوّن الاسم على قاعدة بيضاوية، وإلى جانبها مجسّم غزال صغير.",
+      "post": "https://www.instagram.com/p/Dg5OtFdCELU/",
+      "photos": [
+        "photos/name-candle-1.jpg",
+        "photos/name-candle-2.jpg"
+      ]
+    },
+    {
+      "id": "white-holiday-tree",
+      "name": "White dotted holiday tree",
+      "name_ar": "شجرة أعياد بيضاء مزيّنة",
+      "type": "Holiday décor",
+      "type_ar": "زينة الأعياد",
+      "price": 12,
+      "price_is_demo": true,
+      "text": "A white tabletop tree topped with a gold star and decorated with colorful dots.",
+      "text_ar": "شجرة بيضاء للطاولة تعلوها نجمة ذهبية وتزيّنها نقاط ملوّنة.",
+      "post": "https://www.instagram.com/reel/DgfNicsAJOO/",
+      "photos": [
+        "photos/white-holiday-tree-1.jpg"
+      ]
+    },
+    {
+      "id": "spiral-holiday-tree",
+      "name": "Green spiral holiday tree",
+      "name_ar": "شجرة أعياد خضراء حلزونية",
+      "type": "Holiday décor",
+      "type_ar": "زينة الأعياد",
+      "price": 13,
+      "price_is_demo": true,
+      "text": "A green tabletop tree with a spiral shape, gold accents and a round base.",
+      "text_ar": "شجرة خضراء للطاولة بتصميم حلزوني وتفاصيل ذهبية وقاعدة دائرية.",
+      "post": "https://www.instagram.com/reel/DgfNicsAJOO/",
+      "photos": [
+        "photos/spiral-holiday-tree-1.jpg"
+      ]
+    },
+    {
+      "id": "classic-holiday-tree",
+      "name": "Classic green holiday tree",
+      "name_ar": "شجرة أعياد خضراء كلاسيكية",
+      "type": "Holiday décor",
+      "type_ar": "زينة الأعياد",
+      "price": 12,
+      "price_is_demo": true,
+      "text": "A green branch-textured tabletop tree with colorful ornaments and a gold star.",
+      "text_ar": "شجرة خضراء للطاولة بتفاصيل أغصان وزينة ملوّنة ونجمة ذهبية.",
+      "post": "https://www.instagram.com/reel/DgfNicsAJOO/",
+      "photos": [
+        "photos/classic-holiday-tree-1.jpg"
+      ]
+    },
+    {
+      "id": "custom-silicone-molds",
+      "name": "Custom silicone molds",
+      "name_ar": "قوالب سيليكون حسب الطلب",
+      "type": "Craft supplies",
+      "type_ar": "مستلزمات الأشغال اليدوية",
+      "price": 18,
+      "price_is_demo": true,
+      "text": "White silicone molds shown in round and decorative shapes.",
+      "text_ar": "قوالب سيليكون بيضاء بأشكال دائرية وزخرفية.",
+      "post": "https://www.instagram.com/reel/DgaYPQtok_a/",
+      "photos": [
+        "photos/custom-silicone-molds-1.jpg"
+      ]
+    }
+  ]
+}

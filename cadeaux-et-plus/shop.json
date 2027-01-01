@@ -1,0 +1,163 @@
+{
+  "name": "Cadeaux Et Plus",
+  "name_ar": "كادو إيه بلوس",
+  "sells": "Gifts, festive accessories and stationery",
+  "sells_ar": "هدايا وإكسسوارات للأعياد وقرطاسية",
+  "look": "soft",
+  "colors": {
+    "main": "#6a1831",
+    "background": "#fff8f6"
+  },
+  "tagline": "Small surprises worth wrapping",
+  "tagline_ar": "مفاجآت صغيرة تستحقّ التغليف",
+  "about": "Cadeaux Et Plus is a gift shop in Bkenneya, Metn. Message the shop on Instagram about gifts and delivery.",
+  "about_ar": "كادو إيه بلوس محلّ هدايا في بقنّايا، المتن. راسلوا المحلّ على إنستغرام للاستفسار عن الهدايا والتوصيل.",
+  "city": "Bkenneya, Metn",
+  "city_ar": "بقنّايا، المتن",
+  "instagram": "cadeauxetplus.lb",
+  "delivery": "Delivery available",
+  "delivery_ar": "التوصيل متاح",
+  "currency": "USD",
+  "research": {
+    "followers": 117,
+    "last_post": "2026-12-29",
+    "checked_on": "2027-01-01",
+    "no_website_check": "Checked Instagram bio, Linktree and search results. The bio destinations lead to social accounts and the shop location.",
+    "domain_idea": "cadeauxetpluslb.com",
+    "personal_line": "I liked the green notebook and travel bottle gift set.",
+    "missing": [
+      "Logo",
+      "Opening hours",
+      "Phone",
+      "WhatsApp",
+      "Street address",
+      "Delivery fee and areas",
+      "Payment",
+      "Exchange",
+      "Published prices"
+    ]
+  },
+  "hero": "photos/hero.jpg",
+  "products": [
+    {
+      "id": "green-notebook-gift-set",
+      "name": "Green notebook and bottle set",
+      "name_ar": "طقم دفتر وقنينة باللون الأخضر",
+      "type": "Stationery",
+      "type_ar": "قرطاسية",
+      "price": 23,
+      "price_is_demo": true,
+      "text": "A matching green notebook, pen and bottle presented together in a gift box.",
+      "text_ar": "دفتر وقلم وقنينة باللون الأخضر منسّقة في علبة هدايا.",
+      "post": "https://www.instagram.com/p/DhBStd2l9Rl/",
+      "photos": [
+        "photos/green-notebook-gift-set-1.jpg"
+      ]
+    },
+    {
+      "id": "brown-notebook-pen",
+      "name": "Brown notebook and pen set",
+      "name_ar": "طقم دفتر بني وقلم",
+      "type": "Stationery",
+      "type_ar": "قرطاسية",
+      "price": 15,
+      "price_is_demo": true,
+      "text": "A warm brown notebook with a round clasp and a pen on the side.",
+      "text_ar": "دفتر بني دافئ اللون بإغلاق دائري وقلم إلى جانبه.",
+      "post": "https://www.instagram.com/p/DhBStd2l9Rl/",
+      "photos": [
+        "photos/brown-notebook-pen-1.jpg"
+      ]
+    },
+    {
+      "id": "gingerbread-plush",
+      "name": "Gingerbread plush",
+      "name_ar": "دمية بسكويت الزنجبيل القماشية",
+      "type": "Plush gifts",
+      "type_ar": "دمى قماشية",
+      "price": 11,
+      "price_is_demo": true,
+      "text": "A gingerbread-shaped plush with a green bow and red buttons.",
+      "text_ar": "دمية قماشية على شكل بسكويت الزنجبيل مع ربطة خضراء وأزرار حمراء.",
+      "post": "https://www.instagram.com/p/DhBEjWNlw4J/",
+      "photos": [
+        "photos/gingerbread-plush-1.jpg"
+      ]
+    },
+    {
+      "id": "tree-and-cottage-plush",
+      "name": "Tree and cottage plush",
+      "name_ar": "دمى شجرة وكوخ قماشية",
+      "type": "Plush gifts",
+      "type_ar": "دمى قماشية",
+      "price": 12,
+      "price_is_demo": true,
+      "text": "A green tree with a gold star beside a red cottage with a snowy roof.",
+      "text_ar": "شجرة خضراء بنجمة ذهبية إلى جانب كوخ أحمر بسقف أبيض كالثلج.",
+      "post": "https://www.instagram.com/p/DhBEjWNlw4J/",
+      "photos": [
+        "photos/tree-and-cottage-plush-1.jpg"
+      ]
+    },
+    {
+      "id": "festive-mug",
+      "name": "Snow globe holiday mug",
+      "name_ar": "كوب أعياد بشكل كرة ثلجية",
+      "type": "Holiday tableware",
+      "type_ar": "أواني الأعياد",
+      "price": 12,
+      "price_is_demo": true,
+      "text": "A festive mug paired with a clear domed top, shown in several designs.",
+      "text_ar": "كوب للأعياد مع غطاء شفّاف مقبّب، يظهر بتصاميم مختلفة.",
+      "post": "https://www.instagram.com/p/DhLUrxcl5U-/",
+      "photos": [
+        "photos/festive-mug-1.jpg"
+      ]
+    },
+    {
+      "id": "holiday-serving-set",
+      "name": "Holiday serving set",
+      "name_ar": "طقم تقديم للأعياد",
+      "type": "Holiday tableware",
+      "type_ar": "أواني الأعياد",
+      "price": 16,
+      "price_is_demo": true,
+      "text": "A round plate and matching pieces decorated with red and green holiday motifs.",
+      "text_ar": "طبق دائري مع قطع متناسقة مزخرفة برسومات الأعياد بالأحمر والأخضر.",
+      "post": "https://www.instagram.com/p/DhLUrxcl5U-/",
+      "photos": [
+        "photos/holiday-serving-set-1.jpg"
+      ]
+    },
+    {
+      "id": "holiday-party-glasses",
+      "name": "Festive party glasses",
+      "name_ar": "نظّارات حفلات الأعياد",
+      "type": "Accessories",
+      "type_ar": "إكسسوارات",
+      "price": 5,
+      "price_is_demo": true,
+      "text": "Playful novelty glasses with red, green and gold holiday decorations.",
+      "text_ar": "نظّارات مرحة للحفلات بزينة أعياد حمراء وخضراء وذهبية.",
+      "post": "https://www.instagram.com/p/DhGab8nl0AS/",
+      "photos": [
+        "photos/holiday-party-glasses-1.jpg"
+      ]
+    },
+    {
+      "id": "holiday-socks",
+      "name": "Holiday socks",
+      "name_ar": "جوارب الأعياد",
+      "type": "Accessories",
+      "type_ar": "إكسسوارات",
+      "price": 6,
+      "price_is_demo": true,
+      "text": "Festive socks with raised holiday characters in several colors.",
+      "text_ar": "جوارب للأعياد بعدّة ألوان مع شخصيات بارزة.",
+      "post": "https://www.instagram.com/p/DhGab8nl0AS/",
+      "photos": [
+        "photos/holiday-socks-1.jpg"
+      ]
+    }
+  ]
+}

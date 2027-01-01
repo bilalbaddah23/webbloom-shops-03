@@ -1,0 +1,148 @@
+{
+  "name": "Furn Rassif",
+  "name_ar": "فرن رصيف",
+  "sells": "Sourdough bread, sandwiches and baked sweets",
+  "sells_ar": "خبز ساوردو وساندويشات وحلويات مخبوزة",
+  "look": "soft",
+  "colors": {
+    "main": "#67391f",
+    "background": "#fcf7ef"
+  },
+  "tagline": "Sourdough, sandwiches and something sweet",
+  "tagline_ar": "ساوردو وساندويشات وشي حلو",
+  "about": "Furn Rassif is a Tripoli bakery specializing in sourdough. Reach the bakery through Instagram for availability and orders.",
+  "about_ar": "فرن رصيف مخبز في طرابلس متخصّص بالساوردو. راسلوا الفرن على إنستغرام للسؤال عن المتوفّر والطلبات.",
+  "city": "Tripoli",
+  "city_ar": "طرابلس",
+  "address": "Ashir El Dayeh Street",
+  "address_ar": "شارع عشير الداية",
+  "instagram": "furnrassif",
+  "currency": "USD",
+  "research": {
+    "followers": 1280,
+    "last_post": "2026-12-31",
+    "checked_on": "2027-01-01",
+    "no_website_check": "Official Instagram bio and both Facebook destinations checked. A search for the business and its handle found no standalone shop site.",
+    "domain_idea": "furnrassif.com",
+    "personal_line": "The twisted sesame brioche with salmon caught my eye.",
+    "missing": [
+      "Logo",
+      "Map",
+      "Opening hours",
+      "Phone",
+      "WhatsApp",
+      "Delivery",
+      "Payment",
+      "Exchange",
+      "Published prices"
+    ]
+  },
+  "hero": "photos/hero.jpg",
+  "products": [
+    {
+      "id": "sourdough-sandwich",
+      "name": "Toasted sourdough sandwich",
+      "name_ar": "ساندويش ساوردو محمّص",
+      "type": "Sandwiches",
+      "type_ar": "ساندويشات",
+      "price": 7,
+      "price_is_demo": true,
+      "text": "Toasted sourdough slices with a layered filling and greens on the side.",
+      "text_ar": "شرائح ساوردو محمّصة مع حشوة بطبقات وخضار جانبية.",
+      "post": "https://www.instagram.com/p/DhgMswqiOe8/",
+      "photos": [
+        "photos/sourdough-sandwich-1.jpg"
+      ]
+    },
+    {
+      "id": "salmon-brioche",
+      "name": "Salmon sourdough brioche",
+      "name_ar": "بريوش ساوردو بالسلمون",
+      "type": "Sandwiches",
+      "type_ar": "ساندويشات",
+      "price": 9,
+      "price_is_demo": true,
+      "text": "Salmon in a twisted sesame brioche, served with a wedge of lemon.",
+      "text_ar": "سلمون داخل بريوش ملتف بالسمسم، مع قطعة ليمون.",
+      "post": "https://www.instagram.com/p/DhTReb3FTk4/",
+      "photos": [
+        "photos/salmon-brioche-1.jpg"
+      ]
+    },
+    {
+      "id": "country-sourdough",
+      "name": "Country sourdough loaf",
+      "name_ar": "رغيف ساوردو ريفي",
+      "type": "Bread",
+      "type_ar": "خبز",
+      "price": 6,
+      "price_is_demo": true,
+      "text": "A round hand-scored loaf with a golden flour-dusted crust.",
+      "text_ar": "رغيف دائري بشقوق على القشرة الذهبية المرشوشة بالدقيق.",
+      "post": "https://www.instagram.com/p/DhIExMaCDp_/",
+      "photos": [
+        "photos/country-sourdough-1.jpg"
+      ]
+    },
+    {
+      "id": "sesame-sourdough-bagel",
+      "name": "Sesame sourdough bagel",
+      "name_ar": "بيغل ساوردو بالسمسم",
+      "type": "Bread",
+      "type_ar": "خبز",
+      "price": 3,
+      "price_is_demo": true,
+      "text": "A twisted sourdough bagel generously coated with sesame.",
+      "text_ar": "بيغل ساوردو ملتف ومغطّى بالسمسم.",
+      "post": "https://www.instagram.com/reel/DgSlUXQIAhS/",
+      "photos": [
+        "photos/sesame-sourdough-bagel-1.jpg"
+      ]
+    },
+    {
+      "id": "vegan-banana-cake",
+      "name": "Vegan banana cake",
+      "name_ar": "كيك موز نباتي",
+      "type": "Sweets",
+      "type_ar": "حلويات",
+      "price": 5,
+      "price_is_demo": true,
+      "text": "A dark banana loaf with chocolate pieces scattered across the top.",
+      "text_ar": "كيك موز بلون داكن مع قطع شوكولا على الوجه.",
+      "post": "https://www.instagram.com/p/DfkMfxLCFCF/",
+      "photos": [
+        "photos/vegan-banana-cake-1.jpg"
+      ]
+    },
+    {
+      "id": "chunk-cookie",
+      "name": "Chocolate chunk cookie",
+      "name_ar": "كوكيز بقطع الشوكولا",
+      "type": "Sweets",
+      "type_ar": "حلويات",
+      "price": 3,
+      "price_is_demo": true,
+      "text": "A thick golden cookie with visible chunks of chocolate.",
+      "text_ar": "كوكيز سميكة وذهبية مع قطع شوكولا واضحة.",
+      "post": "https://www.instagram.com/p/Df5CpOviDnG/",
+      "photos": [
+        "photos/chunk-cookie-1.jpg"
+      ]
+    },
+    {
+      "id": "wafer-cookie",
+      "name": "Chocolate wafer cookie",
+      "name_ar": "كوكيز بويفر الشوكولا",
+      "type": "Sweets",
+      "type_ar": "حلويات",
+      "price": 3.5,
+      "price_is_demo": true,
+      "text": "A golden cookie topped with a chocolate-coated wafer piece.",
+      "text_ar": "كوكيز ذهبية تعلوها قطعة ويفر مغطّاة بالشوكولا.",
+      "post": "https://www.instagram.com/p/Df5CpOviDnG/",
+      "photos": [
+        "photos/wafer-cookie-1.jpg"
+      ]
+    }
+  ]
+}

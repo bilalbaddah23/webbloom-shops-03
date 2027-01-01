@@ -1,0 +1,120 @@
+{
+  "name": "11 Eleven Coffeeshop",
+  "name_ar": "إليفن إليفن كوفي شوب",
+  "sells": "Coffee, cold drinks and pastries",
+  "sells_ar": "قهوة ومشروبات باردة ومعجّنات",
+  "look": "soft",
+  "colors": {
+    "main": "#34432b",
+    "background": "#f9f5ee"
+  },
+  "tagline": "A coffee break in Tripoli",
+  "tagline_ar": "استراحة قهوة بطرابلس",
+  "about": "11 Eleven is a coffee shop in Tripoli serving hot drinks, iced coffee and pastries. Call or message the shop to ask about the menu and delivery.",
+  "about_ar": "إليفن إليفن كوفي شوب في طرابلس يقدّم مشروبات ساخنة وقهوة مثلّجة ومعجّنات. اتّصلوا بالمحلّ أو راسلوه للاستفسار عن المنيو والتوصيل.",
+  "city": "Tripoli",
+  "city_ar": "طرابلس",
+  "address": "Naqabet Al-Ateba Street",
+  "address_ar": "شارع نقابة الأطبّاء",
+  "phone": "+961 79 111 553",
+  "instagram": "11.11coffeeshop",
+  "hours": "6:30 AM to 1:00 AM",
+  "hours_ar": "من ٦:٣٠ صباحاً إلى ١:٠٠ بعد منتصف الليل",
+  "delivery": "Free delivery near Tripoli",
+  "delivery_ar": "توصيل مجّاني قرب طرابلس",
+  "currency": "USD",
+  "research": {
+    "followers": 25654,
+    "last_post": "2027-01-01",
+    "checked_on": "2027-01-01",
+    "no_website_check": "Official Instagram and Linktree checked. The public hub links a hosted restaurant menu, TikTok and Google Maps. No standalone site found by search.",
+    "domain_idea": "11elevencoffee.com",
+    "personal_line": "The reel with the cinnamon roll and the iced latte made me want a coffee break.",
+    "missing": [
+      "Logo",
+      "WhatsApp",
+      "Exact delivery boundaries",
+      "Payment",
+      "Exchange",
+      "Published prices for pictured items"
+    ]
+  },
+  "hero": "photos/hero.jpg",
+  "products": [
+    {
+      "id": "hot-coffee",
+      "name": "Hot coffee with milk foam",
+      "name_ar": "قهوة ساخنة برغوة الحليب",
+      "type": "Hot drinks",
+      "type_ar": "مشروبات ساخنة",
+      "price": 4,
+      "price_is_demo": true,
+      "text": "A hot espresso-style drink served in a white cup and saucer with foamed milk.",
+      "text_ar": "مشروب قهوة ساخن برغوة الحليب، يُقدّم بفنجان أبيض مع صحن.",
+      "post": "https://www.instagram.com/p/DhQexJqADvM/",
+      "photos": [
+        "photos/hot-coffee-1.jpg"
+      ]
+    },
+    {
+      "id": "cinnamon-roll",
+      "name": "Cinnamon roll",
+      "name_ar": "رول قرفة",
+      "type": "Pastries",
+      "type_ar": "معجّنات",
+      "price": 4,
+      "price_is_demo": true,
+      "text": "A golden spiral pastry served on a small tray.",
+      "text_ar": "قطعة معجّنات ذهبية ملفوفة تُقدّم على صينية صغيرة.",
+      "post": "https://www.instagram.com/reel/DhLKcURo4p4/",
+      "photos": [
+        "photos/cinnamon-roll-1.jpg"
+      ]
+    },
+    {
+      "id": "iced-latte",
+      "name": "Iced latte",
+      "name_ar": "لاتيه مثلّج",
+      "type": "Iced drinks",
+      "type_ar": "مشروبات مثلّجة",
+      "price": 4.5,
+      "price_is_demo": true,
+      "text": "A pale iced coffee served in a clear branded takeaway cup.",
+      "text_ar": "قهوة مثلّجة بلون فاتح تُقدّم بكوب شفّاف يحمل شعار المحلّ.",
+      "post": "https://www.instagram.com/reel/DhLKcURo4p4/",
+      "photos": [
+        "photos/iced-latte-1.jpg"
+      ]
+    },
+    {
+      "id": "topped-hot-chocolate",
+      "name": "Loaded hot chocolate",
+      "name_ar": "شوكولا ساخنة مع إضافات",
+      "type": "Hot drinks",
+      "type_ar": "مشروبات ساخنة",
+      "price": 5.5,
+      "price_is_demo": true,
+      "text": "Warm chocolate topped with a swirl of cream and colorful candy pieces.",
+      "text_ar": "شوكولا ساخنة تعلوها كريمة وقطع حلوى ملوّنة.",
+      "post": "https://www.instagram.com/reel/Dhkav52Aswl/",
+      "photos": [
+        "photos/topped-hot-chocolate-1.jpg"
+      ]
+    },
+    {
+      "id": "breakfast-spread",
+      "name": "Breakfast spread",
+      "name_ar": "تشكيلة فطور",
+      "type": "Breakfast",
+      "type_ar": "فطور",
+      "price": 11,
+      "price_is_demo": true,
+      "text": "A breakfast spread with baked pastries and savory plates.",
+      "text_ar": "تشكيلة فطور مع معجّنات مخبوزة وأطباق مالحة.",
+      "post": "https://www.instagram.com/reel/DhfYmsEgR_8/",
+      "photos": [
+        "photos/breakfast-spread-1.jpg"
+      ]
+    }
+  ]
+}

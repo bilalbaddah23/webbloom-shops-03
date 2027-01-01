@@ -38,18 +38,18 @@
   "hero": "photos/hero.jpg",
   "products": [
     {
-      "id": "silver-evergreen-centerpiece",
-      "name": "Silver evergreen centerpiece",
-      "name_ar": "تنسيق أخضر بلمسات فضية",
-      "type": "Seasonal arrangements",
-      "type_ar": "تنسيقات موسمية",
-      "price": 42,
+      "id": "floral-favor",
+      "name": "Flower candle with a name",
+      "name_ar": "شمعة بالورود مع اسم",
+      "type": "Event favors",
+      "type_ar": "توزيعات المناسبات",
+      "price": 10,
       "price_is_demo": true,
-      "text": "Evergreen sprigs, pinecones and silver ornaments in a round container with tall silver candles.",
-      "text_ar": "أغصان خضراء وأكواز صنوبر وزينة فضية في وعاء دائري مع شموع فضية طويلة.",
-      "post": "https://www.instagram.com/p/DhDGtGaCC2U/",
+      "text": "A candle in a white pot with red and pink wax roses and a name on the front.",
+      "text_ar": "شمعة في وعاء أبيض مع ورود حمراء وزهرية من الشمع واسم على الواجهة.",
+      "post": "https://www.instagram.com/reel/DhJHD9aIZDY/",
       "photos": [
-        "photos/silver-evergreen-centerpiece-1.jpg"
+        "photos/floral-favor-1.jpg"
       ]
     },
     {
@@ -69,18 +69,18 @@
       ]
     },
     {
-      "id": "red-holiday-arrangement",
-      "name": "Red candle holiday arrangement",
-      "name_ar": "تنسيق أعياد بشموع حمراء",
+      "id": "silver-evergreen-centerpiece",
+      "name": "Silver evergreen centerpiece",
+      "name_ar": "تنسيق أخضر بلمسات فضية",
       "type": "Seasonal arrangements",
       "type_ar": "تنسيقات موسمية",
-      "price": 44,
+      "price": 42,
       "price_is_demo": true,
-      "text": "A red holiday arrangement with greenery, bright berries, ribbon and tall candles.",
-      "text_ar": "تنسيق أعياد أحمر مع أغصان خضراء وحبّات حمراء وشرائط وشموع طويلة.",
-      "post": "https://www.instagram.com/p/DhSipRwiCxZ/",
+      "text": "Evergreen sprigs, pinecones and silver ornaments in a round container with tall silver candles.",
+      "text_ar": "أغصان خضراء وأكواز صنوبر وزينة فضية في وعاء دائري مع شموع فضية طويلة.",
+      "post": "https://www.instagram.com/p/DhDGtGaCC2U/",
       "photos": [
-        "photos/red-holiday-arrangement-1.jpg"
+        "photos/silver-evergreen-centerpiece-1.jpg"
       ]
     },
     {
@@ -99,18 +99,18 @@
       ]
     },
     {
-      "id": "floral-favor",
-      "name": "Pink and red floral favor",
-      "name_ar": "توزيعة بزهور زهرية وحمراء",
-      "type": "Event favors",
-      "type_ar": "توزيعات المناسبات",
-      "price": 10,
+      "id": "red-holiday-arrangement",
+      "name": "Red candle holiday arrangement",
+      "name_ar": "تنسيق أعياد بشموع حمراء",
+      "type": "Seasonal arrangements",
+      "type_ar": "تنسيقات موسمية",
+      "price": 44,
       "price_is_demo": true,
-      "text": "A small white container topped with red and pink blooms.",
-      "text_ar": "وعاء أبيض صغير تزيّنه زهور حمراء وزهرية.",
-      "post": "https://www.instagram.com/reel/DhJHD9aIZDY/",
+      "text": "A red holiday arrangement with greenery, bright berries, ribbon and tall candles.",
+      "text_ar": "تنسيق أعياد أحمر مع أغصان خضراء وحبّات حمراء وشرائط وشموع طويلة.",
+      "post": "https://www.instagram.com/p/DhSipRwiCxZ/",
       "photos": [
-        "photos/floral-favor-1.jpg"
+        "photos/red-holiday-arrangement-1.jpg"
       ]
     }
   ]

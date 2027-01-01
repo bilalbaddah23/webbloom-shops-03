@@ -129,7 +129,8 @@
       "post": "https://www.instagram.com/p/DhamUDEOvW8/",
       "photos": [
         "photos/glass-cup-1.jpg"
-      ]
+      ],
+      "hidden": true
     }
   ]
 }

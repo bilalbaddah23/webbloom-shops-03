@@ -1,0 +1,119 @@
+{
+  "name": "Ikram Shop",
+  "name_ar": "إكرام للأدوات المنزلية",
+  "sells": "Drinkware and household goods",
+  "sells_ar": "أواني المشروبات وأدوات منزلية",
+  "look": "clean",
+  "colors": {
+    "main": "#414b24",
+    "background": "#faf8ef"
+  },
+  "tagline": "Set the table with Ikram",
+  "tagline_ar": "رتّبوا السفرة مع إكرام",
+  "about": "Ikram Shop stocks household goods and tableware in Abu Samra, Tripoli. Order through the shop’s WhatsApp or ask about delivery.",
+  "about_ar": "إكرام محلّ للأدوات المنزلية وأواني المائدة في أبو سمراء، طرابلس. اطلبوا عبر واتساب المحلّ أو استفسروا عن التوصيل.",
+  "city": "Tripoli",
+  "city_ar": "طرابلس",
+  "address": "Abu Samra, Al-Bayan School Road, Gardenia Building, opposite Tripoli Park",
+  "address_ar": "أبو سمراء، طريق مدرسة البيان، بناية الغاردينيا، مقابل طرابلس بارك",
+  "instagram": "ikramshop_lb",
+  "whatsapp": "96171082888",
+  "phone": "+961 71 082 888",
+  "delivery": "Delivery throughout Lebanon",
+  "delivery_ar": "توصيل إلى جميع المناطق اللبنانية",
+  "currency": "USD",
+  "research": {
+    "followers": 38001,
+    "last_post": "2026-12-31",
+    "checked_on": "2027-01-01",
+    "no_website_check": "Official Instagram posts use WhatsApp for orders. Search by exact handle, store name and phone surfaced directories and social accounts. Full bio links were not visible in the public view.",
+    "domain_idea": "ikramshoplb.com",
+    "personal_line": "I liked the floral coffee cups displayed with the serving trays.",
+    "missing": [
+      "Logo",
+      "Map",
+      "Current opening hours",
+      "Delivery fee and timing",
+      "Payment",
+      "Exchange"
+    ]
+  },
+  "hero": "photos/hero.jpg",
+  "products": [
+    {
+      "id": "floral-cup-set",
+      "name": "Floral coffee cups and serving tray",
+      "name_ar": "طقم فناجين مزهّرة مع صينية",
+      "type": "Coffee sets",
+      "type_ar": "أطقم قهوة",
+      "price": 24,
+      "price_is_demo": false,
+      "text": "Floral coffee cups with a matching serving tray. The shop published this price for the full dozen with the tray.",
+      "text_ar": "فناجين قهوة مزهّرة مع صينية تقديم. السعر المنشور للطقم الكامل من ١٢ فنجاناً مع الصينية.",
+      "post": "https://www.instagram.com/reel/DhdHAVEKru7/",
+      "photos": [
+        "photos/floral-cup-set-1.jpg"
+      ]
+    },
+    {
+      "id": "yellow-juice-set",
+      "name": "Yellow floral juice set",
+      "name_ar": "طقم عصير بزهور صفراء",
+      "type": "Drinkware",
+      "type_ar": "أواني المشروبات",
+      "price": 16,
+      "price_is_demo": false,
+      "text": "A glass pitcher and matching glasses with a yellow floral pattern.",
+      "text_ar": "إبريق زجاجي مع أكواب متناسقة بنقشة زهور صفراء.",
+      "post": "https://www.instagram.com/reel/Dhh3lL1qRFu/",
+      "photos": [
+        "photos/yellow-juice-set-1.jpg"
+      ]
+    },
+    {
+      "id": "orange-juice-set",
+      "name": "Orange floral juice set",
+      "name_ar": "طقم عصير بزهور برتقالية",
+      "type": "Drinkware",
+      "type_ar": "أواني المشروبات",
+      "price": 16,
+      "price_is_demo": true,
+      "text": "A clear pitcher and coordinated glasses with warm orange decorations.",
+      "text_ar": "إبريق شفّاف وأكواب متناسقة بزخرفة برتقالية.",
+      "post": "https://www.instagram.com/reel/Dhh3lL1qRFu/",
+      "photos": [
+        "photos/orange-juice-set-1.jpg"
+      ]
+    },
+    {
+      "id": "rose-cup-set",
+      "name": "Rose coffee cup set",
+      "name_ar": "طقم قهوة بوردة بارزة",
+      "type": "Coffee sets",
+      "type_ar": "أطقم قهوة",
+      "price": 22,
+      "price_is_demo": true,
+      "text": "Ivory cups and saucers with a raised pink rose and green leaves.",
+      "text_ar": "فناجين وصحون عاجية مع وردة زهرية بارزة وأوراق خضراء.",
+      "post": "https://www.instagram.com/p/DhkzqcSCjw-/",
+      "photos": [
+        "photos/rose-cup-set-1.jpg"
+      ]
+    },
+    {
+      "id": "handheld-frother",
+      "name": "Handheld frother",
+      "name_ar": "خفّاق يدوي",
+      "type": "Kitchen tools",
+      "type_ar": "أدوات المطبخ",
+      "price": 4,
+      "price_is_demo": false,
+      "text": "A compact black whisk with a thin stem.",
+      "text_ar": "خفّاق أسود صغير بساق رفيعة.",
+      "post": "https://www.instagram.com/reel/DhnrPyUqrRJ/",
+      "photos": [
+        "photos/handheld-frother-1.jpg"
+      ]
+    }
+  ]
+}

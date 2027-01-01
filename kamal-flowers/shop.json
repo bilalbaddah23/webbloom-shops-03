@@ -1,0 +1,117 @@
+{
+  "name": "Kamal Flowers",
+  "name_ar": "أزهار الكمال",
+  "sells": "Flower bouquets and occasion arrangements",
+  "sells_ar": "باقات ورد وتنسيقات للمناسبات",
+  "look": "soft",
+  "colors": {
+    "main": "#682d3f",
+    "background": "#fff8f7"
+  },
+  "tagline": "Flowers worth giving",
+  "tagline_ar": "ورد يليق بالهدية",
+  "about": "Kamal Flowers makes bouquets and floral arrangements in Tripoli. Contact the shop on Instagram about custom designs.",
+  "about_ar": "أزهار الكمال ينسّق الباقات والزهور في طرابلس. راسلوا المحلّ على إنستغرام للاستفسار عن التصاميم المخصّصة.",
+  "city": "Tripoli",
+  "city_ar": "طرابلس",
+  "instagram": "kamal.flowers",
+  "currency": "USD",
+  "research": {
+    "followers": 42436,
+    "last_post": "2026-12-22",
+    "checked_on": "2027-01-01",
+    "no_website_check": "Checked original public Instagram reels and searched the florist name and handle. Listings surfaced social links. Full bio links were not visible in the public view.",
+    "domain_idea": "kamalflowerslb.com",
+    "personal_line": "The big heart bouquet outlined with white flowers caught my eye.",
+    "missing": [
+      "Logo",
+      "Verified street address",
+      "Map",
+      "Hours",
+      "Phone",
+      "WhatsApp",
+      "Delivery",
+      "Payment",
+      "Exchange",
+      "Published prices"
+    ]
+  },
+  "hero": "photos/hero.jpg",
+  "products": [
+    {
+      "id": "pink-cream-bouquet",
+      "name": "Pink and cream bouquet",
+      "name_ar": "باقة زهرية وكريمية",
+      "type": "Bouquets",
+      "type_ar": "باقات",
+      "price": 58,
+      "price_is_demo": true,
+      "text": "A full round bouquet with pink and cream blooms tied with a pink ribbon.",
+      "text_ar": "باقة دائرية كبيرة بزهور زهرية وكريمية مربوطة بشريط زهري.",
+      "post": "https://www.instagram.com/reel/DhI9uG4J857/",
+      "photos": [
+        "photos/pink-cream-bouquet-1.jpg"
+      ]
+    },
+    {
+      "id": "heart-rose-bouquet",
+      "name": "Heart-shaped red rose bouquet",
+      "name_ar": "باقة ورد أحمر بشكل قلب",
+      "type": "Occasion bouquets",
+      "type_ar": "باقات للمناسبات",
+      "price": 92,
+      "price_is_demo": true,
+      "text": "Red roses arranged in a heart, with a white floral border and a gold-colored birthday topper.",
+      "text_ar": "ورد أحمر منسّق بشكل قلب مع إطار من زهور بيضاء وزينة عيد ميلاد ذهبية اللون.",
+      "post": "https://www.instagram.com/reel/DgiZbYzqgH_/",
+      "photos": [
+        "photos/heart-rose-bouquet-1.jpg"
+      ]
+    },
+    {
+      "id": "initial-rose-bouquet",
+      "name": "Red rose bouquet with an initial",
+      "name_ar": "باقة ورد أحمر بحرف مخصّص",
+      "type": "Occasion bouquets",
+      "type_ar": "باقات للمناسبات",
+      "price": 75,
+      "price_is_demo": true,
+      "text": "Cream blooms form an initial set against a field of red roses.",
+      "text_ar": "زهور كريمية ترسم حرفاً وسط باقة من الورد الأحمر.",
+      "post": "https://www.instagram.com/reel/DhGlHnLR0KQ/",
+      "photos": [
+        "photos/initial-rose-bouquet-1.jpg"
+      ]
+    },
+    {
+      "id": "burgundy-rose-bouquet",
+      "name": "Deep red rose bouquet",
+      "name_ar": "باقة ورد أحمر داكن",
+      "type": "Bouquets",
+      "type_ar": "باقات",
+      "price": 72,
+      "price_is_demo": true,
+      "text": "A large, densely arranged round bouquet of deep red roses.",
+      "text_ar": "باقة دائرية كبيرة من الورد الأحمر الداكن المرصوص.",
+      "post": "https://www.instagram.com/reel/Dgfq74Wq4El/",
+      "photos": [
+        "photos/burgundy-rose-bouquet-1.jpg"
+      ]
+    },
+    {
+      "id": "pink-gift-bouquet",
+      "name": "Pink bouquet with gift accents",
+      "name_ar": "باقة هدايا زهرية",
+      "type": "Gift arrangements",
+      "type_ar": "تنسيقات هدايا",
+      "price": 68,
+      "price_is_demo": true,
+      "text": "Pale flowers and small gift accents arranged in pink wrapping.",
+      "text_ar": "زهور فاتحة وإضافات هدايا صغيرة في تغليف زهري.",
+      "post": "https://www.instagram.com/reel/DhQwKTjNxom/",
+      "photos": [
+        "photos/pink-gift-bouquet-1.jpg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "name": "Concept Household",
+  "name_ar": "كونسبت للأدوات المنزلية",
+  "sells": "Bedding and kitchen essentials",
+  "sells_ar": "مفروشات وأدوات للمطبخ",
+  "look": "clean",
+  "colors": {
+    "main": "#3b4b40",
+    "background": "#f8f7ef"
+  },
+  "tagline": "Useful finds for home and table",
+  "tagline_ar": "اختيارات عمليّة للبيت والسفرة",
+  "about": "Concept Household shares kitchen tools and home essentials in Lebanon. Order by WhatsApp or Instagram and ask about nationwide delivery.",
+  "about_ar": "كونسبت للأدوات المنزلية يقدّم أدوات للمطبخ ومستلزمات للبيت في لبنان. اطلبوا عبر واتساب أو إنستغرام واسألوا عن التوصيل إلى كلّ المناطق.",
+  "instagram": "concept_household",
+  "whatsapp": "96181088012",
+  "phone": "+961 81 088 012",
+  "delivery": "Delivery across Lebanon",
+  "delivery_ar": "توصيل إلى جميع المناطق اللبنانية",
+  "currency": "USD",
+  "research": {
+    "followers": 20357,
+    "last_post": "2026-12-16",
+    "checked_on": "2027-01-01",
+    "no_website_check": "Official posts direct orders to WhatsApp or Instagram. No standalone site surfaced when searching the name, handle and phone. Full bio destinations were not visible.",
+    "domain_idea": "concepthouseholdlb.com",
+    "personal_line": "I liked the round serving board you used to lay out breakfast.",
+    "missing": [
+      "Logo",
+      "City",
+      "Address",
+      "Map",
+      "Hours",
+      "Delivery fee and timing",
+      "Payment",
+      "Exchange",
+      "Published prices"
+    ]
+  },
+  "hero": "photos/hero.jpg",
+  "products": [
+    {
+      "id": "textured-bedding",
+      "name": "Textured bedding set",
+      "name_ar": "طقم مفروشات بملمس بارز",
+      "type": "Bedding",
+      "type_ar": "مفروشات",
+      "price": 38,
+      "price_is_demo": true,
+      "text": "A taupe textured bedding set with matching pillow covers.",
+      "text_ar": "طقم مفروشات بلون بيج مائل إلى البني مع أغطية وسائد متناسقة.",
+      "post": "https://www.instagram.com/reel/Dgp7NeRIY3T/",
+      "photos": [
+        "photos/textured-bedding-1.jpg",
+        "photos/textured-bedding-2.jpg"
+      ]
+    },
+    {
+      "id": "ribbed-grey-bedding",
+      "name": "Ribbed grey bedding set",
+      "name_ar": "طقم مفروشات رمادي مضلّع",
+      "type": "Bedding",
+      "type_ar": "مفروشات",
+      "price": 38,
+      "price_is_demo": true,
+      "text": "A grey bed covering with raised ribs and a matching pillow cover.",
+      "text_ar": "غطاء سرير رمادي بخطوط بارزة مع غطاء وسادة متناسق.",
+      "post": "https://www.instagram.com/reel/Dg256eKoH3X/",
+      "photos": [
+        "photos/ribbed-grey-bedding-1.jpg"
+      ]
+    },
+    {
+      "id": "electric-coffee-pot",
+      "name": "Electric rakwe",
+      "name_ar": "ركوة كهربائية",
+      "type": "Kitchen appliances",
+      "type_ar": "أجهزة المطبخ",
+      "price": 20,
+      "price_is_demo": true,
+      "text": "A metal coffee pot with a dark handle and a round electric base.",
+      "text_ar": "ركوة معدنية بمقبض داكن وقاعدة كهربائية مستديرة.",
+      "post": "https://www.instagram.com/reel/DgiK74jIulX/",
+      "photos": [
+        "photos/electric-coffee-pot-1.jpg"
+      ]
+    },
+    {
+      "id": "stuffed-leaf-press",
+      "name": "Stuffed-leaf cooking weight",
+      "name_ar": "تقّالة للمحشي وورق العنب",
+      "type": "Cookware",
+      "type_ar": "أدوات الطبخ",
+      "price": 9,
+      "price_is_demo": true,
+      "text": "A round perforated weight that sits over stuffed vegetables or leaves while they cook.",
+      "text_ar": "تقّالة دائرية مثقّبة توضع فوق المحشي أو ورق العنب أثناء الطبخ.",
+      "post": "https://www.instagram.com/reel/DgnT6V-osMl/",
+      "photos": [
+        "photos/stuffed-leaf-press-1.jpg"
+      ]
+    },
+    {
+      "id": "round-serving-board",
+      "name": "Round serving board",
+      "name_ar": "لوح تقديم دائري",
+      "type": "Serveware",
+      "type_ar": "أواني التقديم",
+      "price": 16,
+      "price_is_demo": true,
+      "text": "A round wooden-look serving board. The shop lists 30 cm and 40 cm sizes.",
+      "text_ar": "لوح تقديم دائري بمظهر خشبي. يذكر المحلّ قياسَي ٣٠ و٤٠ سم.",
+      "post": "https://www.instagram.com/reel/Dgxnu_mI63v/",
+      "photos": [
+        "photos/round-serving-board-1.jpg"
+      ]
+    }
+  ]
+}

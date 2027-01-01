@@ -12,8 +12,8 @@
   "hero": "photos/hero.jpg",
   "tagline": "Jewelry for the moments you keep",
   "tagline_ar": "مجوهرات للحظات التي تبقى",
-  "about": "Bassam Soutou Jewelry is a jewelry shop in Zgharta. Contact the shop on WhatsApp for custom orders and current prices.",
-  "about_ar": "مجوهرات بسّام سوتو محلّ مجوهرات في زغرتا. تواصلوا مع المحلّ عبر واتساب للطلبات الخاصة والأسعار الحالية.",
+  "about": "Bassam Soutou Jewelry has been in Zgharta since 1988. Write to the shop on WhatsApp for custom orders and today’s prices.",
+  "about_ar": "مجوهرات بسّام سوتو في زغرتا منذ عام 1988. راسلوا المحلّ عبر واتساب للطلبات الخاصة وأسعار اليوم.",
   "city": "Zgharta",
   "city_ar": "زغرتا",
   "instagram": "bassamsoutoujewelry",
@@ -22,54 +22,6 @@
   "currency": "USD",
   "products": [
     {
-      "id": "domed-ring",
-      "name": "Domed textured ring",
-      "name_ar": "خاتم قبّة بملمس محبّب",
-      "type": "Rings",
-      "type_ar": "خواتم",
-      "price": 365,
-      "price_is_demo": true,
-      "text": "A gold-toned dome ring with a line of blue-grey accents.",
-      "text_ar": "خاتم ذهبي اللون بقبّة محبّبة وصفّ من التفاصيل الزرقاء المائلة إلى الرمادي.",
-      "photos": [
-        "photos/domed-ring-1.jpg"
-      ],
-      "post": "https://www.instagram.com/bassamsoutoujewelry/p/DhdkMYxDtNu/",
-      "posted": "2026-12-27"
-    },
-    {
-      "id": "textured-bangle",
-      "name": "Textured gold-tone bangle",
-      "name_ar": "سوار ذهبي اللون بملمس محبّب",
-      "type": "Bracelets",
-      "type_ar": "أساور",
-      "price": 420,
-      "price_is_demo": true,
-      "text": "A rounded gold-toned bangle with a dimpled surface. The photo also shows a second bangle.",
-      "text_ar": "سوار دائري ذهبي اللون بسطح منقّط، وتظهر في الصورة أيضاً قطعة ثانية.",
-      "photos": [
-        "photos/textured-bangle-1.jpg"
-      ],
-      "post": "https://www.instagram.com/bassamsoutoujewelry/p/DhdkMYxDtNu/",
-      "posted": "2026-12-27"
-    },
-    {
-      "id": "twisted-bracelet",
-      "name": "Twisted textured bracelet",
-      "name_ar": "سوار مجدول بملمس بارز",
-      "type": "Bracelets",
-      "type_ar": "أساور",
-      "price": 540,
-      "price_is_demo": true,
-      "text": "A wide bracelet with interlaced, textured bands in contrasting metallic tones.",
-      "text_ar": "سوار عريض بشرائط متداخلة ذات ملمس بارز ودرجات معدنية متباينة.",
-      "photos": [
-        "photos/twisted-bracelet-1.jpg"
-      ],
-      "post": "https://www.instagram.com/bassamsoutoujewelry/p/DhQj_V1lsxb/",
-      "posted": "2026-12-22"
-    },
-    {
       "id": "swirl-pendant",
       "name": "Openwork swirl pendant",
       "name_ar": "عقد بتعليقة حلزونية مفرّغة",
@@ -77,8 +29,8 @@
       "type_ar": "عقود",
       "price": 320,
       "price_is_demo": true,
-      "text": "A fine chain with a sculptural pendant combining polished curves and openwork.",
-      "text_ar": "سلسلة رفيعة مع تعليقة تجمع منحنيات لامعة وتفاصيل مفرّغة.",
+      "text": "A fine chain with a pendant of polished curves and openwork.",
+      "text_ar": "سلسلة رفيعة مع تعليقة بمنحنيات لامعة وتفاصيل مفرّغة.",
       "photos": [
         "photos/swirl-pendant-1.jpg"
       ],
@@ -93,8 +45,8 @@
       "type_ar": "خواتم",
       "price": 390,
       "price_is_demo": true,
-      "text": "A gold-toned ring with sweeping curves around an openwork center.",
-      "text_ar": "خاتم ذهبي اللون بمنحنيات تحيط بوسط مفرّغ.",
+      "text": "Polished curves around an openwork centre, made to match the swirl pendant.",
+      "text_ar": "منحنيات لامعة حول وسط مفرّغ، يتناسق مع العقد الحلزوني.",
       "photos": [
         "photos/swirl-ring-1.jpg"
       ],
@@ -102,34 +54,52 @@
       "posted": "2026-12-19"
     },
     {
-      "id": "woven-band",
-      "name": "Woven-texture band",
-      "name_ar": "خاتم بتفاصيل منسوجة",
-      "type": "Rings",
-      "type_ar": "خواتم",
-      "price": 280,
-      "price_is_demo": true,
-      "text": "A broad gold-toned band with a tight diagonal weave pattern.",
-      "text_ar": "خاتم عريض ذهبي اللون بنقشة منسوجة مائلة ومتقاربة.",
-      "photos": [
-        "photos/woven-band-1.jpg"
-      ],
-      "post": "https://www.instagram.com/bassamsoutoujewelry/p/Dg8L2BRhHOX/"
-    },
-    {
-      "id": "green-line-bracelet",
-      "name": "Green and clear line bracelet",
-      "name_ar": "سوار بأحجار خضراء وشفافة",
+      "id": "twisted-bracelet",
+      "name": "Twisted bracelet",
+      "name_ar": "سوار مجدول",
       "type": "Bracelets",
       "type_ar": "أساور",
-      "price": 415,
+      "price": 540,
       "price_is_demo": true,
-      "text": "An oval green accent bracelet with small clear accents between them, shown on the left.",
-      "text_ar": "سوار بتفاصيل خضراء بيضاوية تتخلّلها تفاصيل شفافة صغيرة، ويظهر إلى اليسار.",
+      "text": "A wide bracelet of woven bands in gold, silver and rose tones.",
+      "text_ar": "سوار عريض من شرائط متداخلة بدرجات الذهبي والفضي والوردي.",
       "photos": [
-        "photos/green-line-bracelet-1.jpg"
+        "photos/twisted-bracelet-1.jpg"
       ],
-      "post": "https://www.instagram.com/bassamsoutoujewelry/reel/DhF2qJihX_Y/"
+      "post": "https://www.instagram.com/bassamsoutoujewelry/p/DhQj_V1lsxb/",
+      "posted": "2026-12-22"
+    },
+    {
+      "id": "domed-ring",
+      "name": "Domed ring with green stones",
+      "name_ar": "خاتم قبّة بأحجار خضراء",
+      "type": "Rings",
+      "type_ar": "خواتم",
+      "price": 365,
+      "price_is_demo": true,
+      "text": "A domed ring with a textured surface and rows of olive-green stones.",
+      "text_ar": "خاتم بقبّة محبّبة وصفوف من الأحجار الخضراء الزيتونية.",
+      "photos": [
+        "photos/domed-ring-1.jpg"
+      ],
+      "post": "https://www.instagram.com/bassamsoutoujewelry/p/DhdkMYxDtNu/",
+      "posted": "2026-12-27"
+    },
+    {
+      "id": "textured-bangle",
+      "name": "Textured bangle",
+      "name_ar": "سوار بسطح مفرّغ",
+      "type": "Bracelets",
+      "type_ar": "أساور",
+      "price": 420,
+      "price_is_demo": true,
+      "text": "A rounded bangle covered in small openings, next to one with olive-green stones.",
+      "text_ar": "سوار دائري بسطح مليء بفتحات صغيرة، إلى جانب سوار بأحجار خضراء زيتونية.",
+      "photos": [
+        "photos/textured-bangle-1.jpg"
+      ],
+      "post": "https://www.instagram.com/bassamsoutoujewelry/p/DhdkMYxDtNu/",
+      "posted": "2026-12-27"
     },
     {
       "id": "heart-charm-necklace",
@@ -139,12 +109,42 @@
       "type_ar": "عقود",
       "price": 255,
       "price_is_demo": true,
-      "text": "A fine chain with a circular detail and a heart charm, presented in a box.",
-      "text_ar": "سلسلة رفيعة بحلقة مستديرة وتعليقة على شكل قلب، معروضة في علبة.",
+      "text": "A fine chain with a ring, a heart and a small star, in a gift box.",
+      "text_ar": "سلسلة رفيعة بحلقة وقلب ونجمة صغيرة، في علبة هدية.",
       "photos": [
         "photos/heart-charm-necklace-1.jpg"
       ],
       "post": "https://www.instagram.com/bassamsoutoujewelry/reel/DhDK62JAOTg/"
+    },
+    {
+      "id": "woven-band",
+      "name": "Braided band",
+      "name_ar": "خاتم عريض مجدول",
+      "type": "Rings",
+      "type_ar": "خواتم",
+      "price": 280,
+      "price_is_demo": true,
+      "text": "A wide band with a tight braided pattern.",
+      "text_ar": "خاتم عريض بنقشة مجدولة متقاربة.",
+      "photos": [
+        "photos/woven-band-1.jpg"
+      ],
+      "post": "https://www.instagram.com/bassamsoutoujewelry/p/Dg8L2BRhHOX/"
+    },
+    {
+      "id": "green-line-bracelet",
+      "name": "Green stone bracelet",
+      "name_ar": "سوار بأحجار خضراء",
+      "type": "Bracelets",
+      "type_ar": "أساور",
+      "price": 415,
+      "price_is_demo": true,
+      "text": "Oval green stones with small clear stones in between.",
+      "text_ar": "أحجار خضراء بيضاوية تتخلّلها أحجار شفافة صغيرة.",
+      "photos": [
+        "photos/green-line-bracelet-1.jpg"
+      ],
+      "post": "https://www.instagram.com/bassamsoutoujewelry/reel/DhF2qJihX_Y/"
     }
   ],
   "research": {

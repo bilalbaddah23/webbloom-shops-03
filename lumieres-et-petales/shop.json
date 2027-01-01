@@ -1,0 +1,117 @@
+{
+  "name": "Lumières Et Pétales",
+  "name_ar": "لوميير إيه بيتال",
+  "sells": "Flower arrangements and handmade event favors",
+  "sells_ar": "تنسيقات زهور وتوزيعات مصنوعة يدوياً",
+  "look": "soft",
+  "colors": {
+    "main": "#563b47",
+    "background": "#fdf8f5"
+  },
+  "tagline": "Flowers and keepsakes for special days",
+  "tagline_ar": "زهور وتوزيعات للمناسبات المميّزة",
+  "about": "Lumières Et Pétales makes seasonal arrangements and handmade favors for occasions in Lebanon. Message the shop on Instagram to ask about a design.",
+  "about_ar": "لوميير إيه بيتال يصنع تنسيقات موسمية وتوزيعات يدوية للمناسبات في لبنان. راسلوا المحلّ على إنستغرام للاستفسار عن التصميم.",
+  "instagram": "lumieresetpetales",
+  "currency": "USD",
+  "research": {
+    "followers": 2946,
+    "last_post": "2026-12-27",
+    "checked_on": "2027-01-01",
+    "no_website_check": "Checked the official public Instagram posts and searched by exact name and handle. No standalone website surfaced. The full bio destination could not be verified.",
+    "domain_idea": "lumieresetpetaleslb.com",
+    "personal_line": "I liked the silver candles and pinecones in your winter centerpiece.",
+    "missing": [
+      "Logo",
+      "City",
+      "Address",
+      "Map",
+      "Phone",
+      "WhatsApp",
+      "Hours",
+      "Delivery",
+      "Payment",
+      "Exchange",
+      "Published prices"
+    ]
+  },
+  "hero": "photos/hero.jpg",
+  "products": [
+    {
+      "id": "silver-evergreen-centerpiece",
+      "name": "Silver evergreen centerpiece",
+      "name_ar": "تنسيق أخضر بلمسات فضية",
+      "type": "Seasonal arrangements",
+      "type_ar": "تنسيقات موسمية",
+      "price": 42,
+      "price_is_demo": true,
+      "text": "Evergreen sprigs, pinecones and silver ornaments in a round container with tall silver candles.",
+      "text_ar": "أغصان خضراء وأكواز صنوبر وزينة فضية في وعاء دائري مع شموع فضية طويلة.",
+      "post": "https://www.instagram.com/p/DhDGtGaCC2U/",
+      "photos": [
+        "photos/silver-evergreen-centerpiece-1.jpg"
+      ]
+    },
+    {
+      "id": "baptism-plaque",
+      "name": "Baptism keepsake plaque",
+      "name_ar": "لوحة تذكارية للعماد",
+      "type": "Event favors",
+      "type_ar": "توزيعات المناسبات",
+      "price": 9,
+      "price_is_demo": true,
+      "text": "A white oval relief with a gold-colored display stand.",
+      "text_ar": "لوحة بيضاوية بيضاء بتفاصيل نافرة مع قاعدة عرض ذهبية اللون.",
+      "post": "https://www.instagram.com/p/DhdShJQiBa_/",
+      "photos": [
+        "photos/baptism-plaque-1.jpg",
+        "photos/baptism-plaque-2.jpg"
+      ]
+    },
+    {
+      "id": "red-holiday-arrangement",
+      "name": "Red candle holiday arrangement",
+      "name_ar": "تنسيق أعياد بشموع حمراء",
+      "type": "Seasonal arrangements",
+      "type_ar": "تنسيقات موسمية",
+      "price": 44,
+      "price_is_demo": true,
+      "text": "A red holiday arrangement with greenery, bright berries, ribbon and tall candles.",
+      "text_ar": "تنسيق أعياد أحمر مع أغصان خضراء وحبّات حمراء وشرائط وشموع طويلة.",
+      "post": "https://www.instagram.com/p/DhSipRwiCxZ/",
+      "photos": [
+        "photos/red-holiday-arrangement-1.jpg"
+      ]
+    },
+    {
+      "id": "gold-ornament-bouquet",
+      "name": "Holiday bouquet with gold ornaments",
+      "name_ar": "باقة أعياد بزينة ذهبية",
+      "type": "Seasonal arrangements",
+      "type_ar": "تنسيقات موسمية",
+      "price": 39,
+      "price_is_demo": true,
+      "text": "A compact red and green arrangement with gold-colored round ornaments.",
+      "text_ar": "تنسيق صغير بالأحمر والأخضر مع زينة كروية ذهبية اللون.",
+      "post": "https://www.instagram.com/p/DhF4yd-iLb4/",
+      "photos": [
+        "photos/gold-ornament-bouquet-1.jpg"
+      ]
+    },
+    {
+      "id": "floral-favor",
+      "name": "Pink and red floral favor",
+      "name_ar": "توزيعة بزهور زهرية وحمراء",
+      "type": "Event favors",
+      "type_ar": "توزيعات المناسبات",
+      "price": 10,
+      "price_is_demo": true,
+      "text": "A small white container topped with red and pink blooms.",
+      "text_ar": "وعاء أبيض صغير تزيّنه زهور حمراء وزهرية.",
+      "post": "https://www.instagram.com/reel/DhJHD9aIZDY/",
+      "photos": [
+        "photos/floral-favor-1.jpg"
+      ]
+    }
+  ]
+}

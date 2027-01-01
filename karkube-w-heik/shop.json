@@ -1,0 +1,131 @@
+{
+  "name": "Karkube w Heik",
+  "name_ar": "كركوبة وهيك",
+  "sells": "Drinkware, household décor and gifts",
+  "sells_ar": "أكواب وديكور منزلي وهدايا",
+  "look": "soft",
+  "colors": {
+    "main": "#514033",
+    "background": "#fff7f3"
+  },
+  "tagline": "Colorful finds for coffee and gifting",
+  "tagline_ar": "اختيارات ملوّنة للقهوة والهدايا",
+  "about": "Karkube w Heik shares drinkware and home gifts in Lebanon. Message the shop on WhatsApp for retail orders.",
+  "about_ar": "كركوبة وهيك يعرض أكواب وهدايا للبيت في لبنان. راسلوا المحلّ على واتساب لطلبات المفرّق.",
+  "instagram": "karkube",
+  "phone": "+961 81 733 298",
+  "whatsapp": "96181733298",
+  "currency": "USD",
+  "research": {
+    "followers": 37326,
+    "last_post": "2027-01-01",
+    "checked_on": "2027-01-01",
+    "no_website_check": "Recent official product captions direct customers to retail and wholesale phone numbers. A public bio snapshot shows WhatsApp destinations. Search by handle, business name and phone found no standalone site.",
+    "domain_idea": "karkubeandheik.com",
+    "personal_line": "The blue flower-shaped cup and saucer stood out in your display.",
+    "missing": [
+      "Logo",
+      "City",
+      "Address",
+      "Map",
+      "Opening hours",
+      "Delivery",
+      "Payment",
+      "Exchange",
+      "Published prices"
+    ]
+  },
+  "hero": "photos/hero.jpg",
+  "products": [
+    {
+      "id": "blue-petal-cup",
+      "name": "Blue petal cup and saucer",
+      "name_ar": "فنجان أزرق بشكل بتلات مع صحن",
+      "type": "Cup and saucer sets",
+      "type_ar": "أطقم فناجين وصحون",
+      "price": 8,
+      "price_is_demo": true,
+      "text": "A deep blue cup with a flower-like rim and matching textured saucer.",
+      "text_ar": "فنجان أزرق داكن بحافة على شكل زهرة وصحن متناسق بملمس بارز.",
+      "post": "https://www.instagram.com/reel/DhoEbN8ljfg/",
+      "photos": [
+        "photos/blue-petal-cup-1.jpg"
+      ]
+    },
+    {
+      "id": "pink-heart-cup",
+      "name": "Pink heart cup and saucer",
+      "name_ar": "فنجان بقلب زهري وصحن متناسق",
+      "type": "Cup and saucer sets",
+      "type_ar": "أطقم فناجين وصحون",
+      "price": 8,
+      "price_is_demo": true,
+      "text": "A pale pink cup with a heart on the front and a matching saucer.",
+      "text_ar": "فنجان زهري فاتح عليه قلب مع صحن متناسق.",
+      "post": "https://www.instagram.com/reel/DhoEbN8ljfg/",
+      "photos": [
+        "photos/pink-heart-cup-1.jpg"
+      ]
+    },
+    {
+      "id": "lime-saucer-cup",
+      "name": "Cup with lime green saucer",
+      "name_ar": "فنجان مع صحن أخضر ليموني",
+      "type": "Cup and saucer sets",
+      "type_ar": "أطقم فناجين وصحون",
+      "price": 8,
+      "price_is_demo": true,
+      "text": "An off-white cup with a softly curved rim on a bright green saucer.",
+      "text_ar": "فنجان أبيض مائل إلى العاجي بحافة منحنية وصحن أخضر زاهٍ.",
+      "post": "https://www.instagram.com/reel/DhoEbN8ljfg/",
+      "photos": [
+        "photos/lime-saucer-cup-1.jpg"
+      ]
+    },
+    {
+      "id": "leaf-saucer-cup",
+      "name": "Cup with leaf-shaped saucer",
+      "name_ar": "فنجان مع صحن بشكل ورقة",
+      "type": "Cup and saucer sets",
+      "type_ar": "أطقم فناجين وصحون",
+      "price": 8,
+      "price_is_demo": true,
+      "text": "A white cup with a green handle and a pale leaf-shaped saucer.",
+      "text_ar": "فنجان أبيض بمقبض أخضر وصحن فاتح على شكل ورقة.",
+      "post": "https://www.instagram.com/reel/DhoEbN8ljfg/",
+      "photos": [
+        "photos/leaf-saucer-cup-1.jpg"
+      ]
+    },
+    {
+      "id": "palm-coffee-cup",
+      "name": "Palm-print coffee cup",
+      "name_ar": "فنجان قهوة برسمة نخيل",
+      "type": "Coffee cups",
+      "type_ar": "فناجين قهوة",
+      "price": 5,
+      "price_is_demo": true,
+      "text": "A small light-colored coffee cup decorated with green palm trees.",
+      "text_ar": "فنجان قهوة صغير بلون فاتح تزيّنه رسومات نخيل خضراء.",
+      "post": "https://www.instagram.com/reel/DhnEcnMiSa_/",
+      "photos": [
+        "photos/palm-coffee-cup-1.jpg"
+      ]
+    },
+    {
+      "id": "arched-serving-set",
+      "name": "Decorated coffee serving set",
+      "name_ar": "طقم تقديم قهوة مزخرف",
+      "type": "Serving sets",
+      "type_ar": "أطقم تقديم",
+      "price": 25,
+      "price_is_demo": true,
+      "text": "Small matching cups displayed beside a rectangular serving tray with blue and gold decorative arches.",
+      "text_ar": "فناجين صغيرة متناسقة إلى جانب صينية مستطيلة مزخرفة بأقواس زرقاء وذهبية.",
+      "post": "https://www.instagram.com/reel/DhnEcnMiSa_/",
+      "photos": [
+        "photos/arched-serving-set-1.jpg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "name": "Bassam Soutou Jewelry",
+  "name_ar": "مجوهرات بسّام سوتو",
+  "sells": "Jewelry and custom orders",
+  "sells_ar": "مجوهرات وطلبات حسب الطلب",
+  "look": "clean",
+  "colors": {
+    "main": "#262328",
+    "background": "#faf7f1"
+  },
+  "logo": "photos/logo.jpg",
+  "hero": "photos/hero.jpg",
+  "tagline": "Jewelry for the moments you keep",
+  "tagline_ar": "مجوهرات للحظات التي تبقى",
+  "about": "Bassam Soutou Jewelry is a jewelry shop in Zgharta. Contact the shop on WhatsApp for custom orders and current prices.",
+  "about_ar": "مجوهرات بسّام سوتو محلّ مجوهرات في زغرتا. تواصلوا مع المحلّ عبر واتساب للطلبات الخاصة والأسعار الحالية.",
+  "city": "Zgharta",
+  "city_ar": "زغرتا",
+  "instagram": "bassamsoutoujewelry",
+  "phone": "+961 6 663 821",
+  "whatsapp": "96176580808",
+  "currency": "USD",
+  "products": [
+    {
+      "id": "domed-ring",
+      "name": "Domed textured ring",
+      "name_ar": "خاتم قبّة بملمس محبّب",
+      "type": "Rings",
+      "type_ar": "خواتم",
+      "price": 365,
+      "price_is_demo": true,
+      "text": "A gold-toned dome ring with a line of blue-grey accents.",
+      "text_ar": "خاتم ذهبي اللون بقبّة محبّبة وصفّ من التفاصيل الزرقاء المائلة إلى الرمادي.",
+      "photos": [
+        "photos/domed-ring-1.jpg"
+      ],
+      "post": "https://www.instagram.com/bassamsoutoujewelry/p/DhdkMYxDtNu/",
+      "posted": "2026-12-27"
+    },
+    {
+      "id": "textured-bangle",
+      "name": "Textured gold-tone bangle",
+      "name_ar": "سوار ذهبي اللون بملمس محبّب",
+      "type": "Bracelets",
+      "type_ar": "أساور",
+      "price": 420,
+      "price_is_demo": true,
+      "text": "A rounded gold-toned bangle with a dimpled surface. The photo also shows a second bangle.",
+      "text_ar": "سوار دائري ذهبي اللون بسطح منقّط، وتظهر في الصورة أيضاً قطعة ثانية.",
+      "photos": [
+        "photos/textured-bangle-1.jpg"
+      ],
+      "post": "https://www.instagram.com/bassamsoutoujewelry/p/DhdkMYxDtNu/",
+      "posted": "2026-12-27"
+    },
+    {
+      "id": "twisted-bracelet",
+      "name": "Twisted textured bracelet",
+      "name_ar": "سوار مجدول بملمس بارز",
+      "type": "Bracelets",
+      "type_ar": "أساور",
+      "price": 540,
+      "price_is_demo": true,
+      "text": "A wide bracelet with interlaced, textured bands in contrasting metallic tones.",
+      "text_ar": "سوار عريض بشرائط متداخلة ذات ملمس بارز ودرجات معدنية متباينة.",
+      "photos": [
+        "photos/twisted-bracelet-1.jpg"
+      ],
+      "post": "https://www.instagram.com/bassamsoutoujewelry/p/DhQj_V1lsxb/",
+      "posted": "2026-12-22"
+    },
+    {
+      "id": "swirl-pendant",
+      "name": "Openwork swirl pendant",
+      "name_ar": "عقد بتعليقة حلزونية مفرّغة",
+      "type": "Necklaces",
+      "type_ar": "عقود",
+      "price": 320,
+      "price_is_demo": true,
+      "text": "A fine chain with a sculptural pendant combining polished curves and openwork.",
+      "text_ar": "سلسلة رفيعة مع تعليقة تجمع منحنيات لامعة وتفاصيل مفرّغة.",
+      "photos": [
+        "photos/swirl-pendant-1.jpg"
+      ],
+      "post": "https://www.instagram.com/bassamsoutoujewelry/p/DhI9VgNgLAF/",
+      "posted": "2026-12-19"
+    },
+    {
+      "id": "swirl-ring",
+      "name": "Openwork swirl ring",
+      "name_ar": "خاتم حلزوني مفرّغ",
+      "type": "Rings",
+      "type_ar": "خواتم",
+      "price": 390,
+      "price_is_demo": true,
+      "text": "A gold-toned ring with sweeping curves around an openwork center.",
+      "text_ar": "خاتم ذهبي اللون بمنحنيات تحيط بوسط مفرّغ.",
+      "photos": [
+        "photos/swirl-ring-1.jpg"
+      ],
+      "post": "https://www.instagram.com/bassamsoutoujewelry/p/DhI9VgNgLAF/",
+      "posted": "2026-12-19"
+    },
+    {
+      "id": "woven-band",
+      "name": "Woven-texture band",
+      "name_ar": "خاتم بتفاصيل منسوجة",
+      "type": "Rings",
+      "type_ar": "خواتم",
+      "price": 280,
+      "price_is_demo": true,
+      "text": "A broad gold-toned band with a tight diagonal weave pattern.",
+      "text_ar": "خاتم عريض ذهبي اللون بنقشة منسوجة مائلة ومتقاربة.",
+      "photos": [
+        "photos/woven-band-1.jpg"
+      ],
+      "post": "https://www.instagram.com/bassamsoutoujewelry/p/Dg8L2BRhHOX/"
+    },
+    {
+      "id": "green-line-bracelet",
+      "name": "Green and clear line bracelet",
+      "name_ar": "سوار بأحجار خضراء وشفافة",
+      "type": "Bracelets",
+      "type_ar": "أساور",
+      "price": 415,
+      "price_is_demo": true,
+      "text": "An oval green accent bracelet with small clear accents between them, shown on the left.",
+      "text_ar": "سوار بتفاصيل خضراء بيضاوية تتخلّلها تفاصيل شفافة صغيرة، ويظهر إلى اليسار.",
+      "photos": [
+        "photos/green-line-bracelet-1.jpg"
+      ],
+      "post": "https://www.instagram.com/bassamsoutoujewelry/reel/DhF2qJihX_Y/"
+    },
+    {
+      "id": "heart-charm-necklace",
+      "name": "Heart charm necklace",
+      "name_ar": "عقد بتعليقة قلب",
+      "type": "Necklaces",
+      "type_ar": "عقود",
+      "price": 255,
+      "price_is_demo": true,
+      "text": "A fine chain with a circular detail and a heart charm, presented in a box.",
+      "text_ar": "سلسلة رفيعة بحلقة مستديرة وتعليقة على شكل قلب، معروضة في علبة.",
+      "photos": [
+        "photos/heart-charm-necklace-1.jpg"
+      ],
+      "post": "https://www.instagram.com/bassamsoutoujewelry/reel/DhDK62JAOTg/"
+    }
+  ],
+  "research": {
+    "followers": 58500,
+    "last_post": "2026-12-29",
+    "checked_on": "2027-01-01",
+    "no_website_check": "The Instagram bio directs inquiries to its published phone and WhatsApp. Searches for the shop name, exact handle and business numbers did not show an independent website.",
+    "personal_line": "I liked how you paired the openwork pendant with its matching ring.",
+    "missing": [
+      "street address",
+      "map link",
+      "hours",
+      "delivery",
+      "payment and exchange rules",
+      "published prices and materials",
+      "dates of some source posts"
+    ],
+    "price_references": [
+      "https://www.zoughaibandsons.com/product-category/all-jewelry/by-category/bracelets-by-category/",
+      "https://nacreebijoux.com/collections/gold-rings-1"
+    ]
+  }
+}

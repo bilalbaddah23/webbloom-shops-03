@@ -1,0 +1,135 @@
+{
+  "name": "Souvenir Gift Shop",
+  "name_ar": "سوفينير للهدايا",
+  "sells": "Gifts, bags and home accessories",
+  "sells_ar": "هدايا وحقائب وإكسسوارات للمنزل",
+  "look": "soft",
+  "colors": {
+    "main": "#67384d",
+    "background": "#fff8f8"
+  },
+  "tagline": "Gifts for everyday celebrations",
+  "tagline_ar": "هدايا لمناسبات كلّ يوم",
+  "about": "Souvenir Gift Shop has three branches in Tripoli. You can order through WhatsApp or Instagram and ask for delivery anywhere in Lebanon.",
+  "about_ar": "لسوفينير للهدايا ثلاثة فروع في طرابلس. يمكنكم الطلب عبر واتساب أو إنستغرام والاستفسار عن التوصيل إلى أي منطقة في لبنان.",
+  "city": "Tripoli",
+  "city_ar": "طرابلس",
+  "address": "Azmi (Qadisha Street), Al-Qobbeh (Al-Arz Street), and Abu Samra (Al-Tawhid Street)",
+  "address_ar": "عزمي (شارع قاديشا)، القبّة (شارع الأرز)، وأبو سمراء (شارع التوحيد)",
+  "instagram": "souvenir.giftshop",
+  "phone": "+961 76 575 020",
+  "whatsapp": "96176575020",
+  "delivery": "Delivery across Lebanon",
+  "delivery_ar": "توصيل إلى جميع المناطق اللبنانية",
+  "currency": "USD",
+  "research": {
+    "followers": 34036,
+    "last_post": "2026-12-26",
+    "checked_on": "2027-01-01",
+    "no_website_check": "Official posts direct orders to WhatsApp or Instagram. Independent search by store name, handle and phone found storefront listings but no standalone shop site. The full profile bio link destinations were not visible in the public view.",
+    "domain_idea": "souvenirgiftshoplb.com",
+    "personal_line": "The coffee cup with a tiny lamp over the saucer stood out to me.",
+    "missing": [
+      "Logo",
+      "Opening hours for all branches",
+      "Map for all branches",
+      "Delivery fee and timing",
+      "Payment",
+      "Exchange",
+      "Published prices"
+    ]
+  },
+  "hero": "photos/hero.jpg",
+  "products": [
+    {
+      "id": "coffee-lamp-set",
+      "name": "Cup and mini lamp set",
+      "name_ar": "طقم فنجان ومصباح صغير",
+      "type": "Tableware",
+      "type_ar": "أواني المائدة",
+      "price": 17,
+      "price_is_demo": true,
+      "text": "A patterned cup and matching saucer with a miniature black lamp overhead.",
+      "text_ar": "فنجان مزخرف مع صحن متناسق ومصباح أسود صغير فوقه.",
+      "post": "https://www.instagram.com/reel/DhaIVM2uRKo/",
+      "photos": [
+        "photos/coffee-lamp-set-1.jpg"
+      ]
+    },
+    {
+      "id": "purple-gift-basket",
+      "name": "Purple gift basket",
+      "name_ar": "سلّة هدايا بنفسجية",
+      "type": "Gift sets",
+      "type_ar": "أطقم هدايا",
+      "price": 25,
+      "price_is_demo": true,
+      "text": "A round basket filled with purple gifts and ribbon details.",
+      "text_ar": "سلّة دائرية فيها هدايا بنفسجية وزينة من الشرائط.",
+      "post": "https://www.instagram.com/reel/DhVd57ZuymD/",
+      "photos": [
+        "photos/purple-gift-basket-1.jpg"
+      ]
+    },
+    {
+      "id": "display-tote",
+      "name": "Light-tone tote bag",
+      "name_ar": "حقيبة توت بلون فاتح",
+      "type": "Bags",
+      "type_ar": "حقائب",
+      "price": 14,
+      "price_is_demo": true,
+      "text": "A light-colored tote with narrow handles.",
+      "text_ar": "حقيبة توت بلون فاتح ومقابض رفيعة.",
+      "post": "https://www.instagram.com/p/DhVf-m-OYbZ/",
+      "photos": [
+        "photos/display-tote-1.jpg"
+      ]
+    },
+    {
+      "id": "spot-handbag",
+      "name": "Spotted top-handle bag",
+      "name_ar": "حقيبة يد بنقشة نقاط",
+      "type": "Bags",
+      "type_ar": "حقائب",
+      "price": 13,
+      "price_is_demo": true,
+      "text": "A small top-handle handbag with contrasting dots.",
+      "text_ar": "حقيبة يد صغيرة بمقبض علوي ونقاط بلون متباين.",
+      "post": "https://www.instagram.com/p/DhVf-m-OYbZ/",
+      "photos": [
+        "photos/spot-handbag-1.jpg"
+      ]
+    },
+    {
+      "id": "heart-light",
+      "name": "Heart-shaped decorative light",
+      "name_ar": "إضاءة زينة على شكل قلب",
+      "type": "Décor",
+      "type_ar": "ديكور",
+      "price": 12,
+      "price_is_demo": true,
+      "text": "A heart-shaped decoration on a small base.",
+      "text_ar": "قطعة زينة بشكل قلب على قاعدة صغيرة.",
+      "post": "https://www.instagram.com/p/DhVf-m-OYbZ/",
+      "photos": [
+        "photos/heart-light-1.jpg"
+      ]
+    },
+    {
+      "id": "glass-cup",
+      "name": "Clear handled cup",
+      "name_ar": "كوب شفّاف بمقبض",
+      "type": "Tableware",
+      "type_ar": "أواني المائدة",
+      "price": 8,
+      "price_is_demo": true,
+      "text": "A transparent handled cup displayed with the shop’s glassware.",
+      "text_ar": "كوب شفّاف بمقبض ضمن تشكيلة الأواني الزجاجية.",
+      "post": "https://www.instagram.com/p/DhamUDEOvW8/",
+      "photos": [
+        "photos/glass-cup-1.jpg"
+      ]
+    }
+  ]
+}
